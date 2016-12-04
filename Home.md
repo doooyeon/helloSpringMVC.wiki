@@ -13,6 +13,7 @@
 
 ##Controller
 * CourseController.java
+* HomeController.java
 
 ##Service
 * CourseService.java
