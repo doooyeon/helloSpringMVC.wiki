@@ -12,7 +12,7 @@
 
 ***
 1. @RequestMapping("/showcreditbysemester")
-*  ㅇㅇㅇ
+   *  ㅇㅇㅇ
 *  creditbysemester.jsp를 보여줌
 
 2. @RequestMapping("/showcoursebysemester")
@@ -36,6 +36,7 @@
 6. @RequestMapping("/showregisteredcourses")
 *  
 *  registeredcourse.jsp를 보여줌
+
 ***
 
 ## CourseService
