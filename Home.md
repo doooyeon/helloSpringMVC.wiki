@@ -1,4 +1,4 @@
-#Course Management System Project Arqitecture
+#Course Management System Project Structure
 ##Model
 * Course.java
 
