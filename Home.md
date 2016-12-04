@@ -3,19 +3,20 @@
 * Course.java
 
 ##View
-* loginForm.jsp
-* loginSuccess.jsp
-* loginFail.jsp
-* registerForm.jsp
-* registerSuccess.jsp
-* registerFail.jsp
+* home.jsp
+* creditbysemester.jsp
+* coursebysemester.jsp
+* creditbydivision.jsp
+* registerforcourses.jsp
+* registersuccess.jsp
+* registeredcourse.jsp
 
 ##Controller
-* index.java
-* Home.java
-* DoLogin.java
-* DoRegister   
+* CourseController.java
 
 ##Service
+* CourseService.java
 
 ##DAO
+* CourseDAO.java
+* CourseMapper.java
