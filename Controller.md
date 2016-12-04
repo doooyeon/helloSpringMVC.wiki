@@ -11,6 +11,7 @@
 
 ## CourseDAO
 *  데이터베이스를 접근하기 위한 클래스
+*  JdbcTemplate를 이용해 sql문의 결과를 얻어옴
 
 ## CourseMapper
 *  SQL문 결과의 레코드를 Course객체로 매핑하는 클래스
