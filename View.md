@@ -30,7 +30,7 @@
    *  /doregister로 사용자가 입력한 값을 넘겨줌
 
 ## registersuccess.jsp
-*  수강 신청에 대한 성공 처리 화면
+*  수강 신청에 대한 성공 처리 화면을 보여줌
 *  수강 신청된 과목 조회
    *  /showregisteredcourses
 
