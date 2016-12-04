@@ -1,6 +1,6 @@
 ## HomeController
 *  Home으로 부터 오는 request를 처리하는 controller
-*  "/" RequestMapping
+*  @RequestMapping("/")
 *  home.jsp를 보여줌
 
 ## CourseController
@@ -11,7 +11,17 @@
 *  Viewname을 리턴
 
 ***
+1. @RequestMapping("/showcreditbysemester")
 
+2. @RequestMapping("/showcoursebysemester")
+
+3. @RequestMapping("/showcreditbydivision")
+
+4. @RequestMapping("/registerforcourses")
+
+5. @RequestMapping("/doregister")
+
+6. @RequestMapping("/showregisteredcourses")
 ***
 
 ## CourseService
