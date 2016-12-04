@@ -1,1 +1,1 @@
-## Model
+## Course
