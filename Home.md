@@ -1,4 +1,4 @@
-#helloSpringMVC
+#helloSpringMVC_Course Management System Project Arqitecture
 **Model**
 * Customer.java
 * CustomerService.java
