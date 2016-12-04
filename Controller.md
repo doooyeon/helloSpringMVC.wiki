@@ -14,4 +14,4 @@
 *  JdbcTemplate를 이용해 sql문의 결과를 얻어옴
 
 ## CourseMapper
-*  SQL문 결과의 레코드를 Course객체로 매핑하는 클래스
+*  sql문 결과의 레코드를 Course객체로 매핑하는 클래스
