@@ -21,7 +21,13 @@
 *  Controller로 부터 전달 받은 구분별 이수 과목이 담긴 Model(courses) 을 table 형태로 보여줌
 
 ## registerforcourses
-
+*  Spring Form Tag를 이용해 사용자로부터 과목에 대한 정보를 입력받음
+*  year, semester, division, credit
+   *  select tag를 이용해 option을 선택
+*  course_id, title
+   *  input tag를 이용해 입력받음
+*  수강신청 버튼을 클릭했을 때 
+   *  /doregister로 사용자가 입력한 값을 넘겨줌
 
 ## registersuccess
 
