@@ -13,29 +13,29 @@
 ***
 1. @RequestMapping("/showcreditbysemester")
  *  ㅇㅇㅇ
-*  creditbysemester.jsp를 보여줌
+ *  creditbysemester.jsp를 보여줌
 
 2. @RequestMapping("/showcoursebysemester")
-*  
-*  coursebysemester.jsp를 보여줌
+ *  
+ *  coursebysemester.jsp를 보여줌
 
 3. @RequestMapping("/showcreditbydivision")
-*  
-*  creditbydivision.jsp를 보여줌
+ *  
+ *  creditbydivision.jsp를 보여줌
 
 4. @RequestMapping("/registerforcourses")
-*  
-*  registerforcourses.jsp를 보여줌
+ *  
+ *  registerforcourses.jsp를 보여줌
 
 5. @RequestMapping("/doregister")
-*  
+ *  
    *  registerforcourses.jsp를 보여줌
-*  
+ *  
    *  registersuccess.jsp를 보여줌
 
 6. @RequestMapping("/showregisteredcourses")
-*  
-*  registeredcourse.jsp를 보여줌
+ *  
+ *  registeredcourse.jsp를 보여줌
 
 ***
 
