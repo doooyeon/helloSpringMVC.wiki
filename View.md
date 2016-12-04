@@ -2,7 +2,7 @@
 *  학기별 이수 학점 조회
    *  /showcreditbysemester
 *  구분별 이수 학점 조회
-   *  /showcreditbydivisio
+   *  /showcreditbydivision
 *  수강신청
    *  /registerforcourses
 *  수강 신청된 과목 조회
@@ -30,6 +30,8 @@
    *  /doregister로 사용자가 입력한 값을 넘겨줌
 
 ## registersuccess
-
+*  수강 신청에 대한 성공 처리 화면
+*  수강 신청된 과목 조회
+   *  /showregisteredcourses
 
 ## registeredcourse
