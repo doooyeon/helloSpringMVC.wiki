@@ -17,22 +17,22 @@
  *  학기별 이수 학점 정보가 담긴 리스트 creditBySemesterList를 courses라는 key로 Model에 저장
  *  creditbysemester.jsp를 보여줌
 
-2. @RequestMapping("/showcoursebysemester")
+* **@RequestMapping("/showcoursebysemester")**
  *  데이터베이스에서 request parameter 값으로 넘어온 year, semster에 이수한 과목 리스트를 얻어옴
  *  학기별 이수 과목 정보가 담긴 리스트 courseBySemesterList를 courses라는 key로 Model에 저장
  *  coursebysemester.jsp를 보여줌
 
-3. @RequestMapping("/showcreditbydivision")
+* **@RequestMapping("/showcreditbydivision")**
  *  데이터베이스의 division 필드 리스트를 얻어옴
  *  데이터베이스에서 division 해당하는 학점의 합을 얻어와 리스트에 저장
  *  구분별 이수 학점 정보가 담긴 리스트 creditByDivisionList를 courses라는 key로 Model에 저장
  *  creditbydivision.jsp를 보여줌
 
-4. @RequestMapping("/registerforcourses")
+* **@RequestMapping("/registerforcourses")**
  *  빈 Course객체를 생성하여 Model 저장 
  *  registerforcourses.jsp를 보여줌
 
-5. @RequestMapping("/doregister")
+* **@RequestMapping("/doregister")**
  *  사용자가 입력한 Form data에 Error가 있을 때
    *  사용자가 입력한 값과 BindingResult를 Model에 저장
     *  data buffering을 통해 view에 넘겨줌
@@ -41,7 +41,7 @@
    *  사용자가 입력한 값이 binding된 Course객체를 DB에 삽입
     *  registersuccess.jsp를 보여줌
 
-6. @RequestMapping("/showregisteredcourses")
+* **@RequestMapping("/showregisteredcourses")**
  *  데이터베이스에서 2017년 1학기 수강 과목을 얻어와 리스트에 저장
  *  수강신청된 2017년 1학기 과목 정보가 담긴 리스트 registeredCoursesrList를 courses라는 key로 Model에 저장
  *  registeredcourse.jsp를 보여줌
