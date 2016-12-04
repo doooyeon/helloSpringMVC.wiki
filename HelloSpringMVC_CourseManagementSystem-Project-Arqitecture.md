@@ -1,4 +1,4 @@
-#helloMVC
+#helloSpringMVC
 **Model**
 * Customer.java
 * CustomerService.java
