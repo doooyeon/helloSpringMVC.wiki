@@ -35,11 +35,11 @@
 5. @RequestMapping("/doregister")
  *  사용자가 입력한 Form data에 Error가 있을 때
    *  사용자가 입력한 값과 BindingResult를 Model에 저장
-   *  data buffering을 통해 view에 넘겨줌
-   *  registerforcourses.jsp를 보여줌
+    *  data buffering을 통해 view에 넘겨줌
+    *  registerforcourses.jsp를 보여줌
  *  사용자가 입력한 Form data에 Error가 없을 때
    *  사용자가 입력한 값이 binding된 Course객체를 DB에 삽입
-   *  registersuccess.jsp를 보여줌
+    *  registersuccess.jsp를 보여줌
 
 6. @RequestMapping("/showregisteredcourses")
  *  데이터베이스에서 2017년 1학기 수강 과목을 얻어와 리스트에 저장
