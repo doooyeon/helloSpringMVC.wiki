@@ -1,10 +1,11 @@
 ## HomeController
 *  Home으로 부터 오는 request를 처리하는 controller
-*  클라이언트의 가장 처음의 request를 처리
+*  request '/'를 mapping
+*  home.jsp를 보여줌
 
 ## CourseController
-*  학사관리에 대해 클라이언트 request를 처리하는 controller. 
-*  각 request에 매핑되는 서블릿을 호출, Model에 결과값을 저장, Viewname을 리턴
+*  학사관리에 대해 클라이언트 request를 처리하는 controller
+*  각 request에 매핑되는 서블릿을 호출, CourseService를 통해 BusinessLogic 수행, Model에 결과값을 저장, Viewname을 리턴
 
 ## CourseService
 *  Controller에서 부터 DAO를 접근하기 위한 클래스
