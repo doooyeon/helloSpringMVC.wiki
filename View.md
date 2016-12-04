@@ -1,4 +1,4 @@
-## home
+## home.jsp
 *  학기별 이수 학점 조회
    *  /showcreditbysemester
 *  구분별 이수 학점 조회
@@ -8,19 +8,19 @@
 *  수강 신청된 과목 조회
    *  /showregisteredcourses
 
-## creditbysemester
+## creditbysemester.jsp
 *  Controller로 부터 전달 받은 학기별 이수 학점이 담긴 Model(courses) 을 table 형태로 보여줌
 *  상세보기 링크를 통해 학기별 이수 과목을 조회
 *  상세보기 링크를 클릭했을 때 
    *  /showcoursebysemester?year=${course.year}&semester=${course.semester}
 
-## coursebysemester
+## coursebysemester.jsp
 *  Controller로 부터 전달 받은 학기별 이수 과목이 담긴 Model(courses) 을 table 형태로 보여줌
 
-## creditbydivision
+## creditbydivision.jsp
 *  Controller로 부터 전달 받은 구분별 이수 과목이 담긴 Model(courses) 을 table 형태로 보여줌
 
-## registerforcourses
+## registerforcourses.jsp
 *  Spring Form Tag를 이용해 사용자로부터 과목에 대한 정보를 입력받음
 *  year, semester, division, credit
    *  select tag를 이용해 option을 선택
@@ -29,9 +29,10 @@
 *  수강신청 버튼을 클릭했을 때 
    *  /doregister로 사용자가 입력한 값을 넘겨줌
 
-## registersuccess
+## registersuccess.jsp
 *  수강 신청에 대한 성공 처리 화면
 *  수강 신청된 과목 조회
    *  /showregisteredcourses
 
-## registeredcourse
+## registeredcourse.jsp
+*  Controller로 부터 전달 받은 2017년 1학기 수강 신청 과목이 담긴 Model(courses) 을 table 형태로 보여줌
