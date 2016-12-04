@@ -1,7 +1,6 @@
 #Course Management System Project Arqitecture
-**Model**
-* Customer.java
-* CustomerService.java
+##Model
+* Course.java
 
 **View**
 * loginForm.jsp
