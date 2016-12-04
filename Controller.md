@@ -11,7 +11,7 @@
 *  Viewname을 리턴
 
 ***
-1. @RequestMapping("/showcreditbysemester")
+* **@RequestMapping("/showcreditbysemester")**
  *  데이터베이스의 year, semester 필드 리스트를 얻어옴
  *  데이터베이스에서 year, semester에 해당하는 학점의 합을 얻어와 리스트에 저장
  *  학기별 이수 학점 정보가 담긴 리스트 creditBySemesterList를 courses라는 key로 Model에 저장
