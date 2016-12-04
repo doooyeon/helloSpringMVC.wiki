@@ -29,17 +29,21 @@
  *  creditbydivision.jsp를 보여줌
 
 4. @RequestMapping("/registerforcourses")
- *  
+ *  빈 Course객체를 생성하여 Model 저장 
  *  registerforcourses.jsp를 보여줌
 
 5. @RequestMapping("/doregister")
- *  
+ *  사용자가 입력한 Form data에 Error가 있을 때
+   *  사용자가 입력한 값과 BindingResult를 Model에 저장
+   *  data buffering을 통해 view에 넘겨줌
    *  registerforcourses.jsp를 보여줌
- *  
+ *  사용자가 입력한 Form data에 Error가 없을 때
+   *  사용자가 입력한 값이 binding된 Course객체를 DB에 삽입
    *  registersuccess.jsp를 보여줌
 
 6. @RequestMapping("/showregisteredcourses")
- *  
+ *  데이터베이스에서 2017년 1학기 수강 과목을 얻어와 리스트에 저장
+ *  수강신청된 2017년 1학기 과목 정보가 담긴 리스트 registeredCoursesrList를 courses라는 key로 Model에 저장
  *  registeredcourse.jsp를 보여줌
 
 ***
