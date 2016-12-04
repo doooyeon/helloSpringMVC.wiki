@@ -1,5 +1,5 @@
 ## Course
-*  과목의 정보를 담고있는 Class
+*  과목의 정보를 담고있는 클래스
    *  year
      : 과목이 개설된 년도
    *  semester
