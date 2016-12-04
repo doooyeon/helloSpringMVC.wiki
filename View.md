@@ -1,8 +1,12 @@
 ## home
 *  학기별 이수 학점 조회
+   *  /showcreditbysemester
 *  구분별 이수 학점 조회
+   *  /showcreditbydivisio
 *  수강신청
+   *  /registerforcourses
 *  수강 신청된 과목 조회
+   *  /showregisteredcourses
 
 ## creditbysemester
 *  학기별 이수 학점이 담긴 Model(courses) 을 table 형태로 보여줌
