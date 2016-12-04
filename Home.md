@@ -2,7 +2,7 @@
 ##Model
 * Course.java
 
-**View**
+##View
 * loginForm.jsp
 * loginSuccess.jsp
 * loginFail.jsp
@@ -10,8 +10,10 @@
 * registerSuccess.jsp
 * registerFail.jsp
 
-**Controller**
+##Controller
 * index.java
 * Home.java
 * DoLogin.java
 * DoRegister   
+
+##Service
