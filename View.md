@@ -27,6 +27,7 @@
 *  course_id, title
    *  input tag를 이용해 입력받음
 *  수강신청 버튼을 클릭했을 때 
+   *  data validation을 통해 입력한 값이 저장된 Coruse와 BindingResult이 넘어오면 이 화면을 이전의 값과 다시 출력
    *  /doregister로 사용자가 입력한 값을 넘겨줌
 
 ## registersuccess.jsp
